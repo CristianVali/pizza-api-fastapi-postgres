@@ -69,3 +69,12 @@ An order's total is not stored: it is computed from `order_items`. Each item kee
 - The password is a demo value, for local practice only.
 - Status values and test data are in Romanian (noua, in livrare, livrata).
 - Not included on purpose: Docker Compose, ORM, authentication, creating orders via the API.
+## Screenshots
+
+Swagger UI at `/docs`:
+
+![Endpoints](docs/swagger-endpoints.png)
+
+Example response for `GET /orders/1`:
+
+![Order response](docs/swagger-order.png)
